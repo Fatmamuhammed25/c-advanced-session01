@@ -1,0 +1,15 @@
+D:\ROUTE\C#advanced\C#advanced\bin\Debug\net10.0\C#advanced.exe
+D:\ROUTE\C#advanced\C#advanced\bin\Debug\net10.0\C#advanced.deps.json
+D:\ROUTE\C#advanced\C#advanced\bin\Debug\net10.0\C#advanced.runtimeconfig.json
+D:\ROUTE\C#advanced\C#advanced\bin\Debug\net10.0\C#advanced.dll
+D:\ROUTE\C#advanced\C#advanced\bin\Debug\net10.0\C#advanced.pdb
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.GeneratedMSBuildEditorConfig.editorconfig
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.AssemblyInfoInputs.cache
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.AssemblyInfo.cs
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.csproj.CoreCompileInputs.cache
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.dll
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\refint\C#advanced.dll
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.pdb
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.genruntimeconfig.cache
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\ref\C#advanced.dll
+D:\ROUTE\C#advanced\C#advanced\obj\Debug\net10.0\C#advanced.csproj.Up2Date
